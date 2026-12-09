@@ -5,7 +5,7 @@
 An interactive data-storytelling project that explores which Instagram post formats and content strategies are associated with stronger audience interaction.
 
 > **Live demo:** After enabling GitHub Pages, add the dashboard link here:  
-> `https://YOUR-USERNAME.github.io/beyond-the-feed/`
+> `https://b47803836.github.io/beyond-the-feed/`
 
 ## Project idea | فكرة المشروع
 
